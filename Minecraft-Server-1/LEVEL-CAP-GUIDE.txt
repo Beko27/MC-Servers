@@ -1,0 +1,24 @@
+HOW LEVEL CAPS AND REGIONS WORK ON THE SERVER
+
+Level cap
+Your Pokemon cannot go above the level of the next gym leader's strongest Pokemon. Beat that gym leader and the cap goes up to the next leader's level. Pokemon at the cap stop gaining exp. Check your current cap on your Trainer Card.
+
+Kanto caps
+Brock 20, Misty 25, Lt. Surge 35, Erika 40, Koga 50, Sabrina 55, Blaine 60, Giovanni 70, Elite Four 75 to 90, Blue 100.
+
+Exp
+Battle exp is 3x.
+
+Trainers refuse to fight you if any Pokemon in your party is over your cap. Put those Pokemon in the PC first.
+
+Moving to a new region (Johto, Hoenn, Sinnoh and others)
+1. Beat the Elite Four and Blue to finish Kanto.
+2. Keep your Trainer Card in your inventory and walk around, or go to a village. A Trainer Association NPC will spawn near you.
+3. Talk to it and pick a new region. Your cap resets to that region's first gym, around level 20 to 30.
+4. Your level 100 Pokemon are now over the cap, so put them in the PC and raise a new team. They become usable again once the cap reaches 100 at the end of the region.
+
+Freeroam
+After finishing a region you can also pick Freeroam at the Trainer Association. The cap is 100, so you can use any Pokemon, but there are no gyms to progress.
+
+Bonus
+Each region you finish permanently gives you better loot from trainers.

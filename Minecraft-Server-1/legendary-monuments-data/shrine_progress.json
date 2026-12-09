@@ -1,0 +1,24 @@
+{
+  "world_1154711551": {
+    "1e0caf1b-38ed-3fc2-922a-71b0468be969": {},
+    "747edbf6-8334-391f-a3f9-5892c9b1ea9e": {
+      "GROUNDBLIGHT": 1
+    },
+    "0be45233-42c3-3f87-93fb-03c6cb3ca0fb": {
+      "GROUNDBLIGHT": 1,
+      "GRASSWITHER": 1
+    },
+    "1d651340-3f9a-3ce8-b055-56be6a133443": {},
+    "b717fee9-8a28-398f-8964-79795c9d9e17": {},
+    "18c1bf44-c596-4851-832c-dac09b685c56": {},
+    "7c48c6fc-c60a-3b84-9801-cad4d024d41d": {
+      "GROUNDBLIGHT": 2,
+      "ICEREND": 2,
+      "FIRESCOURGE": 4
+    },
+    "07c8200f-cfb2-3c5c-9deb-7f39fe10b2dc": {},
+    "6c00ff2c-2541-3d09-ae1b-778c87f3c4fe": {
+      "GRASSWITHER": 1
+    }
+  }
+}
